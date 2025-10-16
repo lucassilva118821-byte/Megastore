@@ -2,7 +2,7 @@
 name = "megastore"
 version = "0.1.0"
 edition = "2024"
-authors = ["Lucas Vasconcelos | lucas.silva.881121@a.fecaf.com.br"]
+authors = ["Lucas Vasconcelos | lucas.silva.118821@a.fecaf.com.br"]
 description = "Sistema de busca e recomendação de produtos utilizando HashMaps e Grafos em Rust"
 
 [dependencies]
