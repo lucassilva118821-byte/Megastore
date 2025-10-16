@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Notebook Dell Inspiron", "brand": "Dell", "category": "Computadores" },
+  { "id": 2, "name": "Smartphone Samsung Galaxy S21", "brand": "Samsung", "category": "Celulares" },
+  { "id": 3, "name": "Smart TV LG 50 Polegadas", "brand": "LG", "category": "TVs" },
+  { "id": 4, "name": "Monitor Gamer Acer 27\"", "brand": "Acer", "category": "Monitores" },
+  { "id": 5, "name": "Tablet Samsung Galaxy Tab A", "brand": "Samsung", "category": "Tablets" }
+]
